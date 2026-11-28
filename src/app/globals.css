@@ -143,16 +143,16 @@
     gap: 14px;
   }
   .hero-photo {
-    width: 104px;
-    height: 104px;
+    width: 124px;
+    height: 124px;
   }
   .hero-name {
-    font-size: 38px;
+    font-size: 26px;
     margin-bottom: 8px;
   }
   .hero-description {
-    font-size: 14px;
-    gap: 4px;
+    font-size: 1px;
+    gap: 1px;
   }
   .hero-actions {
     gap: 6px;
