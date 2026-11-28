@@ -15,7 +15,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mdfaizahmad/" as string | null,
   x: "https://x.com/mdfaiza20470687" as string | null,
   youtube: null as string | null,
-  instagram: null as string | null,
+  instagram: "https://www.instagram.com/faizahmad.in/" as string | null,
   heroLines: [
     "I’m a full stack developer, building thoughtful web experiences.",
     "Exploring AI and turning complex ideas into simple, useful products.",
