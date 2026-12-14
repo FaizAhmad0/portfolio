@@ -454,8 +454,8 @@ export default function Home() {
         </main>
         <footer className="flex flex-col items-center justify-between gap-4 border-t border-[var(--border)] pb-5 pt-4 text-[11px] text-[var(--muted)] sm:flex-row">
           <p>
-            © 2026 Faiz Ahmad <span className="mx-2 opacity-40">/</span> Built
-            with intention.
+            © 2026 Faiz Ahmad <span className="mx-2 opacity-40">/</span>Designed
+            and built by me.
           </p>
           <div className="flex items-center gap-5">
             <span className="flex items-center gap-1.5">

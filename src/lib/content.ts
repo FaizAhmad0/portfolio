@@ -10,7 +10,7 @@ export const profile = {
   github: "https://github.com/FaizAhmad0",
   username: "FaizAhmad0",
   avatar: "/faiz-avatar.jpg",
-  email: null as string | null,
+  email: "mdfaizahmad1020@gmail.com" as string | null,
   resume: "/faiz-full-stack-developer.pdf" as string | null,
   linkedin: "https://www.linkedin.com/in/mdfaizahmad/" as string | null,
   x: "https://x.com/mdfaiza20470687" as string | null,
