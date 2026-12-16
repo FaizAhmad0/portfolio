@@ -49,3 +49,6 @@ Hero copy is in `profile.heroLines`; add X, YouTube, Instagram, and LinkedIn URL
 Deploy to a Next.js-compatible host, then attach `www.faizahmad.in`. This change implements the local repository; it does not configure hosting or DNS. Server-side activity refresh needs outbound access to the provider. Replace the clearly marked placeholders before public launch.
 
 Production build, TypeScript, and ESLint pass. Production dependency audit reported zero vulnerabilities. The inherited Next.js ESLint development tree has a `braces` advisory; npm’s suggested fix downgrades the lint configuration across major versions, so it was not applied automatically. Browser visual and Core Web Vitals measurements were not performed in this environment.
+
+iff you want to see visit to faizahmad.in
+`
